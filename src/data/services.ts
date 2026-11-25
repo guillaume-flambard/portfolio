@@ -191,8 +191,9 @@ export const SERVICES: Service[] = [
       { fr: "La liste des écarts, chacun avec sa cause et la personne qui doit le corriger", en: "The list of differences, each with its cause and who should fix it" },
       { fr: "Un rapport de conformité à signer avant la bascule, qui dit aussi ce qui n’a pas été vérifié", en: "A conformance report to sign before cutover, which also states what was not checked" },
     ],
-    stack: ["PostgreSQL", "SQL", "Python", "TypeScript", "Docker"],
+    stack: ["Java", "Spring Boot", "Angular", "SQL", "PostgreSQL", "Python"],
     proofs: [
+      { label: { fr: "fec-reconcile : mon outil libre qui compare le FEC de l’ancien et du nouveau logiciel, compte par compte, et liste chaque écart", en: "fec-reconcile: my open-source tool that compares the old and new software's FEC exports account by account and lists every gap" }, href: "https://github.com/guillaume-flambard/fec-reconcile" },
       { label: { fr: "CTO d’Echo Travel : réservations sorties de Zapier et Google Sheets vers une application, environ 150 passagers par jour à mon départ", en: "CTO at Echo Travel: bookings moved off Zapier and Google Sheets into an application, about 150 passengers a day when I left" }, href: "/work/echo-travel" },
       { label: { fr: "Medsharing : plus de 100 écrans d’un SaaS clinique réglementé migrés", en: "Medsharing: 100+ screens of a regulated clinical SaaS migrated" }, href: "/about#experience-medsharing" },
       { label: { fr: "CTO de Blue Owl : un moteur Electron de 2 600 fichiers porté vers le web", en: "CTO at Blue Owl: a 2,600-file Electron engine taken to the web" }, href: "/work/blueowl" },
