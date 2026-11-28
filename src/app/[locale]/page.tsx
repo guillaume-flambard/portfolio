@@ -46,8 +46,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <div className="hero-proof">
                 <p className="hero-proof-title">{t("proofTitle")}</p>
                 <ul>
-                  <li><Link href="/work/medsharing"><b>Medsharing</b> {t("proofMedsharing")}</Link></li>
                   <li><Link href="/work/echo-travel"><b>Echo Travel</b> {t("proofEcho")}</Link></li>
+                  <li><Link href="/work/medsharing"><b>Medsharing</b> {t("proofMedsharing")}</Link></li>
                   <li><Link href="/open-source"><b>{t("proofOssName")}</b> {t("proofOss")}</Link></li>
                 </ul>
               </div>

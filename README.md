@@ -1,6 +1,6 @@
 # portfolio
 
-Personal portfolio of Guillaume Flambard, freelance front-end developer. Bilingual FR/EN, statically
+Personal portfolio of Guillaume Flambard, freelance full-stack developer. Bilingual FR/EN, statically
 generated with Next.js.
 
 ## Run

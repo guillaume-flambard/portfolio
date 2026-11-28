@@ -160,7 +160,7 @@ for (const locale of locales) {
 
     test("identifies the engineer, service, experience and next step", async ({ page }) => {
       await page.goto(`/${locale}`);
-      const positioning = locale === "fr" ? "que vous pouvez montrer à vos clients" : "you can show your clients";
+      const positioning = locale === "fr" ? "de l’écran à la production" : "from screen to production";
       await expect(page.getByRole("heading", { level: 1 })).toContainText(positioning);
       await expect(page.locator(".github-activity")).toHaveCount(0);
       await expect(page.locator(".client-background a[href$=\"/open-source\"]")).toBeVisible();

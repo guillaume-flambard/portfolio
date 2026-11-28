@@ -3,9 +3,9 @@
 **Adopted 2026-11-28.** Supersedes the condensed editorial direction (Oswald, warm palette), kept in
 `docs/archive/2026-07-27-design-direction-editorial-condensed.md`.
 
-The site sells front-end work. So the first screen shows real product screens Guillaume worked on, and the
-page proves its own quality instead of claiming it: technical marks, like the dimensions on a plan, measured
-live by the visitor's browser.
+The site sells full-stack work, from the interface to production. So the first screen shows real product
+screens Guillaume worked on, and the page proves its own quality instead of claiming it: technical marks, like the
+dimensions on a plan, measured live by the visitor's browser.
 
 ## Rules
 
