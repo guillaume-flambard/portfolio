@@ -45,7 +45,8 @@ export default async function ProjectPage({ params }: Props) {
     <>
       <SiteNav />
 
-      <article className="pdetail" id="main-content" tabIndex={-1}>
+      <main id="main-content" tabIndex={-1}>
+      <article className="pdetail">
         <div className="wrap">
           <p className="eyebrow"><span className="r" />{t(`kind_${project.verification.kind}` as never)}{project.verification.proof !== "professional-experience" && <> · {t(`proof_${project.verification.proof}` as never)}</>}</p>
           <h1 className="pname">{project.name}</h1>
@@ -182,6 +183,7 @@ export default async function ProjectPage({ params }: Props) {
           </nav>
         </div>
       </article>
+      </main>
 
       <footer className="foot">
         <span>© 2026 Memo Labs · Guillaume Flambard EI</span>

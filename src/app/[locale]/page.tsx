@@ -32,7 +32,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
     <>
       <SiteNav />
 
-      <header className="hero hero-home" id="main-content" tabIndex={-1}>
+      <main id="main-content" tabIndex={-1}>
+      <header className="hero hero-home">
         <div className="wrap">
           <div className="hero-grid">
             <div className="hero-copy">
@@ -101,19 +102,19 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <h3>{t("service3Title")}</h3>
               <p>{t("service3Body")}</p>
               <p className="focus-evidence"><Link href="/work/medsharing">{t("service3Evidence")} <span aria-hidden="true">↗</span></Link></p>
-              <p className="focus-more"><Link href="/services/web-development">{t("serviceMore")} <span aria-hidden="true">→</span></Link></p>
+              <p className="focus-more"><Link href="/services/web-development">{t("serviceMore")}<span className="sr-only">, {t("service3Title")}</span> <span aria-hidden="true">→</span></Link></p>
             </li>
             <li>
               <h3>{t("service2Title")}</h3>
               <p>{t("service2Body")}</p>
               <p className="focus-evidence"><a href="https://demos.memolabs.dev/partenaire-automation/">{t("service2Evidence")} <span aria-hidden="true">↗</span></a></p>
-              <p className="focus-more"><Link href="/services/automation-n8n">{t("serviceMore")} <span aria-hidden="true">→</span></Link></p>
+              <p className="focus-more"><Link href="/services/automation-n8n">{t("serviceMore")}<span className="sr-only">, {t("service2Title")}</span> <span aria-hidden="true">→</span></Link></p>
             </li>
             <li>
               <h3>{t("service1Title")}</h3>
               <p>{t("service1Body")}</p>
               <p className="focus-evidence"><Link href="/work/blueowl">{t("service1Evidence")} <span aria-hidden="true">↗</span></Link></p>
-              <p className="focus-more"><Link href="/services/ai-integration">{t("serviceMore")} <span aria-hidden="true">→</span></Link></p>
+              <p className="focus-more"><Link href="/services/ai-integration">{t("serviceMore")}<span className="sr-only">, {t("service1Title")}</span> <span aria-hidden="true">→</span></Link></p>
             </li>
           </ol>
         </div>
@@ -178,6 +179,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <p><Link className="hero-recruiter-link" href="/contact#recruitment">{t("recruitmentLink")}</Link></p>
         </div>
       </section>
+
+      </main>
 
       <footer className="foot">
         <span>{t("footer")}</span>

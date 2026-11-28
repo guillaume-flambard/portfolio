@@ -51,7 +51,7 @@ export default async function GithubActivity({ locale, includeContributions = tr
                       </span>
                     </a>
                     <Link className="github-build-log-link" href={`/build/${project.fullName}`}>
-                      {t("buildLogCta")} <span aria-hidden="true">→</span>
+                      {t("buildLogCta")}<span className="sr-only">, {project.name}</span> <span aria-hidden="true">→</span>
                     </Link>
                   </li>
                 ))}
@@ -117,7 +117,7 @@ export default async function GithubActivity({ locale, includeContributions = tr
                       </span>
                     </a>
                     <Link className="github-build-log-link" href={"/build/" + project.fullName}>
-                      {t("buildLogCta")} <span aria-hidden="true">→</span>
+                      {t("buildLogCta")}<span className="sr-only">, {project.name}</span> <span aria-hidden="true">→</span>
                     </Link>
                   </li>
                 ))}
