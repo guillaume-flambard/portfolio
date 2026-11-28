@@ -298,7 +298,7 @@ h1.h em { font-style: normal; }
 .github-contribution-repo { font-family: var(--font-mono); font-size: 13px; color: var(--accent); overflow-wrap: anywhere; }
 .github-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 .github-empty { font-size: 15px; line-height: 1.55; color: var(--muted); padding: 24px 0; border-top: 1px solid var(--line); }
-.github-disclaimer { margin-top: 20px; font-size: 13px; color: var(--muted); max-width: 90ch; line-height: 1.55; }
+.github-disclaimer { margin-top: 20px; font-size: 13px; color: var(--muted); max-width: 72ch; line-height: 1.55; }
 @media (hover: hover) {
   .github-profile-link:hover { color: var(--accent); border-color: var(--accent); }
   .github-project-list a:hover .github-item-title, .github-contribution-list a:hover .github-item-title, .open-source-items a:hover .github-item-title { color: var(--accent); }
@@ -437,11 +437,12 @@ h1.h em { font-style: normal; }
 .project-gallery { margin-top: clamp(48px, 7vw, 88px); }
 .project-gallery-intro { margin-bottom: 22px; max-width: 78ch; }
 .project-gallery-intro h2 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.15; }
-.project-gallery-intro p { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+.project-gallery-intro p { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 1.55; max-width: 70ch; }
 .project-gallery .pgallery { margin-top: 0; }
 .project-figure { min-width: 0; margin: 0; background: var(--surface); border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 6px; overflow: hidden; box-shadow: var(--shadow-1); }
 .project-visual-link { display: block; text-decoration: none; cursor: zoom-in; }
 .project-visual-link:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.project-figure figcaption > span:last-child { max-width: 72ch; }
 .project-figure figcaption { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 18px 16px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink); line-height: 1.5; }
 .project-figure-number { color: var(--accent); font-size: 12px; white-space: nowrap; }
 .case-outro { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; padding: clamp(28px, 4vw, 44px) clamp(20px, 3vw, 36px);
@@ -460,7 +461,7 @@ h1.h em { font-style: normal; }
 .case-snapshot-grid > div { padding: 22px 24px 24px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .case-snapshot-grid dt { font-family: var(--font-mono); color: var(--accent); font-size: 13px; font-weight: 500; }
 .case-snapshot-grid dd { margin: 10px 0 0; font-size: 16px; line-height: 1.55; overflow-wrap: anywhere; }
-.case-snapshot-caveat { max-width: 88ch; margin-top: 18px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.case-snapshot-caveat { max-width: 72ch; margin-top: 18px; color: var(--muted); font-size: 14px; line-height: 1.55; }
 .case-snapshot-caveat strong { font-weight: 600; color: var(--ink); }
 .case-snapshot + .plinks { margin-top: 26px; }
 .case-technical { margin-top: 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -553,13 +554,13 @@ h1.h em { font-style: normal; }
 /* ── about: experience timeline, printable CV ─────────────────────────────── */
 .experience { margin-top: clamp(64px, 9vw, 112px); border-top: 1px solid var(--line); padding-top: 56px; }
 .experience .shead { margin-bottom: 26px; }
-.ldesc .experience .timeline-row p { font-size: 16px; line-height: 1.55; margin: 8px 0 0; color: var(--muted); max-width: none; }
+.ldesc .experience .timeline-row p { font-size: 16px; line-height: 1.55; margin: 8px 0 0; color: var(--muted); max-width: 66ch; }
 .ldesc .experience .timeline-row .timeline-role { font-size: 15px; font-weight: 500; color: var(--accent); }
 .timeline { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .timeline-row { display: grid; grid-template-columns: minmax(140px, 205px) minmax(0, 1fr); gap: 26px; padding: 24px 0; border-bottom: 1px solid var(--line); }
 .timeline-date { color: var(--muted); font-size: 13px; padding-top: 5px; }
 .timeline-row h3 { font-size: clamp(1.15rem, 1.8vw, 1.4rem); line-height: 1.25; }
-.timeline-row p { font-size: 16px; color: var(--muted); line-height: 1.55; margin: 8px 0 0; }
+.timeline-row p { font-size: 16px; color: var(--muted); line-height: 1.55; margin: 8px 0 0; max-width: 36em; }
 .timeline-row .timeline-role { color: var(--accent); font-weight: 500; font-size: 15px; }
 .timeline-row .stack { margin-top: 12px; }
 .experience .education { margin-top: 28px; font-size: 16px; }
@@ -567,18 +568,18 @@ h1.h em { font-style: normal; }
 .experience .herobtns { margin-top: 26px; }
 @media (max-width: 620px) { .timeline-row { grid-template-columns: minmax(0, 1fr); gap: 6px; } .timeline-date { padding-top: 0; } }
 
-.resume { max-width: calc(950px + 2 * var(--gutter)); padding-top: clamp(48px, 7vw, 84px); padding-bottom: 80px; }
+.resume { max-width: calc(820px + 2 * var(--gutter)); padding-top: clamp(48px, 7vw, 84px); padding-bottom: 80px; }
 .resume-head { border-bottom: 1px solid var(--line); padding-bottom: 36px; }
 .resume-head h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.04; letter-spacing: -0.035em; }
 .resume-role { color: var(--accent); font-weight: 500; margin-top: 14px; }
-.resume-intro { max-width: 65ch; font-size: 19px; line-height: 1.55; margin-top: 16px; }
+.resume-intro { max-width: 36em; font-size: 19px; line-height: 1.55; margin-top: 16px; }
 .resume-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 15px; margin-top: 18px; }
 .resume-links a { color: var(--ink); overflow-wrap: anywhere; }
 .resume-head .herobtns { margin-top: 28px; }
 .resume-print-hint { color: var(--muted); font-size: 13px; margin-top: 12px; }
 .resume-section { margin-top: 44px; }
 .resume-section h2 { font-size: 1.6rem; margin-bottom: 12px; }
-.resume-section > p { font-size: 17px; line-height: 1.55; }
+.resume-section > p { font-size: 17px; line-height: 1.55; max-width: 36em; }
 .resume-section .timeline-row { grid-template-columns: 155px minmax(0, 1fr); padding: 18px 0; }
 .resume-section .timeline-row h3 { font-size: 1.2rem; }
 .resume-section .timeline-row p { font-size: 15px; }
