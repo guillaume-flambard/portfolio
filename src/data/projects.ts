@@ -98,14 +98,15 @@ export const FEATURED: Project[] = [
     }
   },
   "tagline": {
-    "fr": "Frontend d’une plateforme de réservation de voyages : HTML, CSS et JavaScript, chez Symbyoz.",
-    "en": "Frontend for a travel-booking platform: HTML, CSS and JavaScript, while at Symbyoz."
+    "fr": "V2 d’une plateforme de réservation de voyages chez Symbyoz : API Symfony et front du site en HTML, CSS et JavaScript.",
+    "en": "V2 of a travel-booking platform at Symbyoz: Symfony APIs and the website front end in HTML, CSS and JavaScript."
   },
   "description": {
-    "fr": "Flylooping est une plateforme de recherche et de réservation de voyages multi-destinations. Chez Symbyoz, j’ai travaillé sur l’essentiel de son frontend en HTML, CSS et JavaScript. Une contribution aux interfaces du produit, au sein de l’équipe de l’agence.",
-    "en": "Flylooping is a multi-destination travel search and booking platform. At Symbyoz, I worked across most of its frontend in HTML, CSS and JavaScript, contributing to the product’s interfaces within the agency team."
+    "fr": "Flylooping est une plateforme de recherche et de réservation de voyages multi-destinations. Chez Symbyoz, l’équipe l’a reconstruite en V2 en même temps que l’application mobile : j’ai développé des API Symfony et porté le front du site en HTML, CSS et JavaScript.",
+    "en": "Flylooping is a multi-destination travel search and booking platform. At Symbyoz, the team rebuilt it as a V2 alongside the mobile app: I built Symfony APIs and owned the website front end in HTML, CSS and JavaScript."
   },
   "stack": [
+    "Symfony",
     "HTML",
     "CSS",
     "JavaScript"

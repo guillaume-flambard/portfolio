@@ -51,34 +51,34 @@ export const CASE_STUDIES: CaseStudy[] = [
 },
 {
   "slug": "flylooping",
-  need: {"fr": "Développer les interfaces d’un produit existant", "en": "Build interfaces within an existing product"},
+  need: {"fr": "Reconstruire en V2 un produit en service", "en": "Rebuild a live product as a V2"},
   "preview": {
-    "fr": "Chez Symbyoz : intervention sur l’essentiel du frontend de Flylooping, en HTML, CSS et JavaScript.",
-    "en": "At Symbyoz: work across most of Flylooping’s frontend, using HTML, CSS and JavaScript."
+    "fr": "Chez Symbyoz, poste full-stack : la V2 de Flylooping reconstruite en équipe, avec des API Symfony et le front du site en ligne aujourd’hui (HTML, CSS, JavaScript).",
+    "en": "At Symbyoz, a full-stack role: Flylooping’s V2 rebuilt as a team, with Symfony APIs and the front end of the website live today (HTML, CSS, JavaScript)."
   },
   "role": {
-    "fr": "Contribution principalement frontend chez Symbyoz, 2024 à 2025",
-    "en": "Primarily frontend work at Symbyoz, 2024 to 2025"
+    "fr": "Développeur full-stack chez Symbyoz, 2024 à 2025",
+    "en": "Full-stack developer at Symbyoz, 2024 to 2025"
   },
   "context": {
-    "fr": "Développer les interfaces web d’une plateforme de recherche et de réservation de voyages, au sein d’une équipe d’agence.",
-    "en": "Develop the web interfaces of a travel search and booking platform as part of an agency team."
+    "fr": "Une plateforme de recherche et de réservation de voyages déjà en service, reconstruite en V2 en même temps que son application mobile, au sein d’une équipe d’agence.",
+    "en": "A travel search and booking platform already in service, rebuilt as a V2 alongside its mobile app, within an agency team."
   },
   "ownership": {
-    "fr": "Chez Symbyoz, j’ai travaillé sur l’essentiel du frontend de Flylooping en HTML, CSS et JavaScript.",
-    "en": "At Symbyoz, I worked across most of Flylooping’s frontend in HTML, CSS and JavaScript."
+    "fr": "Chez Symbyoz, j’ai développé des API Symfony de la plateforme et j’ai porté le front du site Flylooping en HTML, CSS et JavaScript.",
+    "en": "At Symbyoz, I built Symfony APIs for the platform and owned the front end of the Flylooping website in HTML, CSS and JavaScript."
   },
   "constraint": {
-    "fr": "Intervenir dans un produit existant au sein de l’équipe Symbyoz, avec une contribution principalement frontend.",
-    "en": "Work within an existing product as part of the Symbyoz team, with a primarily frontend contribution."
+    "fr": "Une V2 menée en parallèle de l’application mobile, dans une petite équipe à distance.",
+    "en": "A V2 built alongside the mobile app, in a small remote team."
   },
   "decision": {
-    "fr": "Développer les interfaces en HTML et CSS, et leurs interactions en JavaScript, dans le produit en place.",
-    "en": "Develop interfaces in HTML and CSS, with JavaScript interactions, within the existing product."
+    "fr": "Côté serveur, des API Symfony ; côté site, des interfaces en HTML et CSS et leurs interactions en JavaScript.",
+    "en": "Symfony APIs on the server; on the website, interfaces in HTML and CSS with their JavaScript interactions."
   },
   "result": {
-    "fr": "Une intervention couvrant la quasi-totalité du frontend, dans l’équipe Symbyoz. Une expérience de développement d’interfaces sur un produit de réservation.",
-    "en": "Work spanning almost the entire frontend within the Symbyoz team. An example of interface development for a booking product."
+    "fr": "Le site Flylooping en ligne aujourd’hui repose sur le front que j’ai porté pendant cette V2, relié aux API de la plateforme.",
+    "en": "The Flylooping website live today runs on the front end I owned during this V2, connected to the platform’s APIs."
   },
   "caveat": {
     "fr": "Contribution chez Symbyoz, dans la période d’avril 2024 à janvier 2025. Le lien public présente le produit actuel.",

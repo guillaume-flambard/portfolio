@@ -55,8 +55,8 @@ export const EXPERIENCES: Experience[] = [
     dates: { fr: "Avril 2024 à janvier 2025", en: "Apr 2024 to Jan 2025" },
     role: { fr: "Développeur full-stack · remote", en: "Full-stack developer · remote" },
     description: {
-      fr: "BananAI en Next.js (authentification, back-office, éditeur de jeux sans code) ; intervention sur l’essentiel du frontend de Flylooping en HTML, CSS et JavaScript.",
-      en: "Built BananAI on Next.js (auth, back-office, no-code game builder); worked across most of Flylooping’s frontend in HTML, CSS and JavaScript.",
+      fr: "BananAI en Next.js (authentification, back-office, éditeur de jeux sans code) ; V2 de Flylooping : API Symfony et front du site en HTML, CSS et JavaScript.",
+      en: "Built BananAI on Next.js (auth, back-office, no-code game builder); Flylooping’s V2: Symfony APIs and the website front end in HTML, CSS and JavaScript.",
     },
     technologies: ["Next.js", "HTML", "CSS", "JavaScript"],
   },

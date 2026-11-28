@@ -5,19 +5,22 @@ import { FEATURED } from "./projects";
 import { SERVICES } from "./services";
 
 describe("Recruiter-facing evidence", () => {
-  it("keeps Flylooping aligned with the owner's confirmed frontend contribution", () => {
+  // Owner confirmed on 2026-11-28: a full-stack role, Symfony APIs plus the front end of the live website.
+  it("keeps Flylooping aligned with the owner's confirmed full-stack contribution", () => {
     const study = CASE_STUDIES.find(p => p.slug === "flylooping")!;
     const project = FEATURED.find(p => p.slug === "flylooping")!;
     const experience = EXPERIENCES.find(p => p.organization === "Symbyoz")!;
     const proof = SERVICES.flatMap(p => p.proofs).find(p => p.href === "/work/flylooping")!;
     for (const locale of ["fr", "en"] as const) {
       for (const text of [study.ownership[locale], project.tagline[locale], experience.description[locale], proof.label[locale]]) {
-        expect(text).toMatch(/frontend/i);
+        expect(text).toMatch(/Symfony/);
+        expect(text).toMatch(/front/i);
         expect(text).not.toMatch(/API sécurisées|secure APIs|secure.feature|fonctionnalités sécurisées/i);
       }
       expect(study.ownership[locale]).toMatch(/HTML.*CSS.*JavaScript/);
+      expect(study.role[locale]).toMatch(/full-stack/i);
     }
-    expect(project.stack).toEqual(expect.arrayContaining(["HTML", "CSS", "JavaScript"]));
+    expect(project.stack).toEqual(expect.arrayContaining(["Symfony", "HTML", "CSS", "JavaScript"]));
   });
   it("features five unique case studies backed by project entries", () => {
     const expected = ["medsharing", "flylooping", "echo-travel", "blueowl", "twenty-crm"];
