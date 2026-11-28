@@ -25,8 +25,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     "en": "Employed frontend developer, 2021 to 2023"
   },
   "context": {
-    "fr": "Moderniser les écrans d’un logiciel de suivi d’essais cliniques construit avec ASP Classic et jQuery, tout en conservant les parcours métier.",
-    "en": "Modernise the screens of clinical-trial software built with ASP Classic and jQuery while retaining its business workflows."
+    "fr": "Un logiciel de suivi d’essais cliniques, construit en ASP Classic et jQuery, que des équipes hospitalières et de recherche clinique utilisaient chaque jour. Il fallait moderniser ses écrans sans changer les parcours métier.",
+    "en": "Clinical-trial software built with ASP Classic and jQuery, used every day by hospital and clinical-research teams. Its screens had to be modernised without changing the business workflows."
   },
   "ownership": {
     "fr": "Migration d’écrans vers HTML5, JavaScript et Bootstrap ; développement de tableaux de bord et travail avec l’équipe sur la séparation frontend/backend.",
@@ -41,8 +41,8 @@ export const CASE_STUDIES: CaseStudy[] = [
     "en": "Interface migration with HTML5, Bootstrap and JavaScript, and frontend/backend separation using XML exchanges."
   },
   "result": {
-    "fr": "Plus de 100 écrans migrés et des tableaux de bord développés pendant cette expérience salariée. Une référence de travail sur un logiciel métier existant.",
-    "en": "100+ screens migrated and dashboards developed during this employment. An example of work on an existing business application."
+    "fr": "Plus de 100 écrans migrés pendant que les équipes continuaient à s’en servir au quotidien, et des tableaux de bord de suivi d’essais en D3 et amCharts.",
+    "en": "100+ screens migrated while the teams kept using the software every day, plus trial-monitoring dashboards in D3 and amCharts."
   },
   "caveat": {
     "fr": "Rôle frontend de septembre 2021 à septembre 2023. Les écrans privés et le code de l’employeur ne sont pas publiés ici.",
@@ -89,20 +89,20 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "echo-travel",
   need: {"fr": "Relier réservation, paiement et opérations", "en": "Connect booking, payments and operations"},
     preview: {
-      fr: "CTO jusqu’en août 2026 : réservations et paiements pour un opérateur maritime en Thaïlande, avec intégration 12Go.",
-      en: "CTO until August 2026: booking and payments for a Thai boat-transfer operator, including 12Go integration.",
+      fr: "CTO jusqu’en août 2026 : toute la plateforme de réservation et de paiement d’un opérateur maritime en Thaïlande, environ 150 passagers par jour.",
+      en: "CTO until August 2026: the whole booking and payment platform of a Thai boat-transfer operator, about 150 passengers a day.",
     },
     role: {
-      fr: "CTO : réservations et paiements (jusqu’en août 2026)",
-      en: "CTO: bookings and payments (until August 2026)",
+      fr: "CTO : toute la plateforme (jusqu’en août 2026)",
+      en: "CTO: the whole platform (until August 2026)",
     },
     context: {
-      fr: "Une activité de transferts maritimes en Thaïlande avait besoin d’un parcours de réservation, de paiements et d’un suivi opérationnel utilisables au quotidien.",
-      en: "A Thai boat-transfer operator needed a daily-use booking, payment and operations workflow.",
+      fr: "Chez un opérateur de transferts en bateau en Thaïlande, les réservations tournaient sur Zapier et Google Sheets. Il fallait une vraie application pour réserver, payer et organiser les départs au quotidien.",
+      en: "At a boat-transfer operator in Thailand, bookings ran on Zapier and Google Sheets. The business needed a real application to book, take payments and run departures every day.",
     },
     ownership: {
-      fr: "CTO : passage du prototype au code de production, interface React, back-end Laravel, paiements Omise et intégration avec la marketplace 12Go.",
-      en: "CTO: moving a prototype into production code, React frontend, Laravel backend, Omise payments and 12Go marketplace integration.",
+      fr: "CTO : j’ai développé toute la plateforme, du prototype au code de production. Interface React (Inertia), back-end Laravel, paiements Omise, billetterie, dispatch et intégration avec la marketplace 12Go.",
+      en: "CTO: I built the whole platform, from prototype to production code. React interface (Inertia), Laravel backend, Omise payments, ticketing, dispatch and the 12Go marketplace integration.",
     },
     constraint: {
       fr: "Des réservations et paiements réels, des opérations saisonnières et des données issues de plusieurs canaux.",
@@ -113,12 +113,12 @@ export const CASE_STUDIES: CaseStudy[] = [
       en: "Keep the workflow cohesive with React/Inertia and Laravel; use one-way 12Go synchronisation to reduce conflicting updates between systems.",
     },
     result: {
-      fr: "Une plateforme de réservation et de suivi opérationnel a été développée au cours de la mission, aujourd’hui terminée. Le site reste accessible ; son exploitation actuelle ne relève plus de ma responsabilité.",
-      en: "A booking and operations platform was developed during this now-completed engagement. The site remains accessible, but I am no longer responsible for its operation.",
+      fr: "Quand je suis parti, en août 2026, la plateforme transportait environ 150 passagers par jour. Le site reste en ligne ; son exploitation ne relève plus de moi.",
+      en: "When I left in August 2026, the platform carried about 150 passengers a day. The site is still online; running it is no longer my responsibility.",
     },
     caveat: {
-      fr: "Mission terminée en août 2026. Les écrans internes, le trafic et l’activité actuelle du produit ne sont pas vérifiables publiquement.",
-      en: "Engagement ended in August 2026. Internal screens, traffic and the product’s current business operations are not publicly verifiable.",
+      fr: "Mission terminée en août 2026. Le nombre de passagers vient de l’activité de l’opérateur à mon départ ; les écrans internes et l’activité actuelle ne sont pas publics.",
+      en: "Engagement ended in August 2026. The passenger figure comes from the operator’s activity when I left; internal screens and current activity are not public.",
     },
   },
   {

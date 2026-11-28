@@ -160,8 +160,8 @@ export const FEATURED: Project[] = [
       note: {"fr":"Site de réservation public accessible le 25/10/2026. L'activité et le volume saisonnier sont rapportés par l'opérateur, sans audit indépendant.","en":"Public booking site accessible on 25 Oct 2026. Operations and seasonal volume are operator-reported, not independently audited."},
     },
     tagline: {
-      fr: "Ancienne mission client : plateforme de réservation et paiements en Thaïlande (terminée en août 2026).",
-      en: "Past client engagement: booking and payments platform in Thailand (ended August 2026).",
+      fr: "CTO, 2025 à août 2026 : toute la plateforme de réservation et de paiement d’un opérateur maritime en Thaïlande.",
+      en: "CTO, 2025 to August 2026: the whole booking and payment platform of a boat-transfer operator in Thailand.",
     },
     description: {
       fr: "Mission de développement full-stack réalisée pour un opérateur de transferts maritimes en Thaïlande, terminée en août 2026. J’ai travaillé sur une plateforme Laravel/React de réservation, le paiement Omise et une intégration à sens unique avec 12Go. Le site reste accessible, mais je ne travaille plus pour cet opérateur et ne revendique pas son exploitation actuelle.",
