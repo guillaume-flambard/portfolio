@@ -1,9 +1,29 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T13:39:07.650Z",
+  "generatedAt": "2026-11-28T21:23:13.278Z",
   "sections": {
     "repositories": {
       "items": [
+        {
+          "name": "engineering-skills",
+          "full_name": "guillaume-flambard/engineering-skills",
+          "html_url": "https://github.com/guillaume-flambard/engineering-skills",
+          "description": "Step-by-step product methods for product engineers, as Agent Skills for Claude Code, Codex and opencode: problem, priorities, shaping, user tests, metrics, shipping.",
+          "language": "Python",
+          "pushed_at": "2026-11-28T20:04:57Z",
+          "created_at": "2026-11-28T15:16:49Z",
+          "topics": [
+            "agent-skills",
+            "claude-code",
+            "codex",
+            "product-discovery",
+            "product-engineering"
+          ],
+          "fork": false,
+          "archived": false,
+          "private": false,
+          "size": 449
+        },
         {
           "name": "fec-reconcile",
           "full_name": "guillaume-flambard/fec-reconcile",
@@ -1022,13 +1042,13 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-11-28T04:17:40Z",
+          "pushed_at": "2026-11-28T21:22:46Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 9656
+          "size": 9738
         },
         {
           "name": "n8n-nodes-opn",
@@ -1451,20 +1471,6 @@
           "size": 193
         },
         {
-          "name": "docusync",
-          "full_name": "guillaume-flambard/docusync",
-          "html_url": "https://github.com/guillaume-flambard/docusync",
-          "description": "DocuSync: B2B micro-SaaS that automatically syncs Google Workspace documents (Docs, Sheets, Slides).",
-          "language": "TypeScript",
-          "pushed_at": "2025-04-30T10:41:37Z",
-          "created_at": "2025-04-30T09:26:20Z",
-          "topics": [],
-          "fork": false,
-          "archived": true,
-          "private": false,
-          "size": 115
-        },
-        {
           "name": "mojolink-site",
           "full_name": "guillaume-flambard/mojolink-site",
           "html_url": "https://github.com/guillaume-flambard/mojolink-site",
@@ -1774,13 +1780,13 @@
           "html_url": "https://github.com/memolabs-dev/trufflo",
           "description": null,
           "language": "Swift",
-          "pushed_at": "2026-11-02T15:45:41Z",
+          "pushed_at": "2026-11-28T18:53:48Z",
           "created_at": "2026-10-04T12:02:00Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 6808
+          "size": 6814
         },
         {
           "name": "agent-reality-bench",
@@ -1912,7 +1918,7 @@
           "html_url": "https://github.com/memolabs-dev/navirox",
           "description": "Navirox: the framework-agnostic Web to Native Mobile platform, Vue first.",
           "language": "TypeScript",
-          "pushed_at": "2026-11-26T17:40:06Z",
+          "pushed_at": "2026-11-28T18:05:20Z",
           "created_at": "2026-09-17T11:38:39Z",
           "topics": [
             "android",
@@ -1931,7 +1937,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 3480
+          "size": 3476
         },
         {
           "name": "uni-protocol",
@@ -1984,11 +1990,53 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-11-28T13:39:07.650Z",
+      "syncedAt": "2026-11-28T21:23:13.278Z",
       "healthy": true
     },
     "merged": {
       "items": [
+        {
+          "title": "chore: ajouter Benjamin aux tech leads dans CODEOWNERS",
+          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/185",
+          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
+          "state": "closed",
+          "created_at": "2026-11-28T15:28:18Z",
+          "closed_at": "2026-11-28T16:32:40Z",
+          "pull_request": {
+            "merged_at": "2026-11-28T16:32:40Z"
+          },
+          "user": {
+            "login": "guillaume-flambard"
+          }
+        },
+        {
+          "title": "chore: écarter Dependabot des notes de release générées",
+          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/184",
+          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
+          "state": "closed",
+          "created_at": "2026-11-28T15:22:58Z",
+          "closed_at": "2026-11-28T16:32:36Z",
+          "pull_request": {
+            "merged_at": "2026-11-28T16:32:36Z"
+          },
+          "user": {
+            "login": "guillaume-flambard"
+          }
+        },
+        {
+          "title": "docs: retirer la structure du Monster de la doc des données",
+          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/181",
+          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
+          "state": "closed",
+          "created_at": "2026-11-27T15:56:48Z",
+          "closed_at": "2026-11-28T16:32:21Z",
+          "pull_request": {
+            "merged_at": "2026-11-28T16:32:21Z"
+          },
+          "user": {
+            "login": "guillaume-flambard"
+          }
+        },
         {
           "title": "docs: décrire les onglets et les colonnes du Monster",
           "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/124",
@@ -2606,25 +2654,11 @@
           }
         }
       ],
-      "syncedAt": "2026-11-28T13:39:07.650Z",
+      "syncedAt": "2026-11-28T21:23:13.278Z",
       "healthy": true
     },
     "open": {
       "items": [
-        {
-          "title": "docs: retirer la structure du Monster de la doc des données",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/181",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "open",
-          "created_at": "2026-11-27T15:56:48Z",
-          "closed_at": null,
-          "pull_request": {
-            "merged_at": null
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
         {
           "title": "feat(poc): le back-office de Rescue Atlas en plugin WordPress",
           "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/161",
@@ -2780,20 +2814,6 @@
           }
         },
         {
-          "title": "fix(core): recognise Windows backslash paths in grep_search output",
-          "html_url": "https://github.com/continuedev/continue/pull/13037",
-          "repository_url": "https://api.github.com/repos/continuedev/continue",
-          "state": "open",
-          "created_at": "2026-07-27T11:45:53Z",
-          "closed_at": null,
-          "pull_request": {
-            "merged_at": null
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
           "title": "fix(invoices): send `page` as the pagination query param, not `current_page`",
           "html_url": "https://github.com/qonto/qonto-mcp-server/pull/17",
           "repository_url": "https://api.github.com/repos/qonto/qonto-mcp-server",
@@ -2864,7 +2884,7 @@
           }
         }
       ],
-      "syncedAt": "2026-11-28T13:39:07.650Z",
+      "syncedAt": "2026-11-28T21:23:13.278Z",
       "healthy": true
     }
   }
