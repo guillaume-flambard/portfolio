@@ -78,10 +78,10 @@ test("project case study distinguishes visible evidence from assumptions", async
   await page.goto("/fr/work/usine");
   await expect(page.locator(".pdetail .eyebrow").first()).toContainText("Accès anticipé");
   await expect(page.locator(".evidence-note")).toContainText("Pas encore d'utilisateur externe");
-  await page.goto("/fr/work/weave");
-  await expect(page.locator(".pdetail .eyebrow").first()).toContainText("Code source uniquement");
-  const links = await page.locator('a[href="https://weave.memolabs.dev"]').count();
-  expect(links).toBe(0);
+  // weave was replaced by the usine on 2026-11-16 and PayKit withdrawn on 2026-11-20: neither page is published.
+  expect((await page.goto("/fr/work/weave"))?.status()).toBe(404);
+  await page.goto("/fr/work/paykit");
+  await expect(page).toHaveURL(/\/fr\/work$/);
 });
 
 test("contact keeps recruitment secondary and uses distinct email subjects", async ({ page }) => {
@@ -250,7 +250,7 @@ test("work listing separates delivered references, past collaborations and exper
   await expect(references).toHaveCount(0);
   // Projects without users stay listed as experimental work, never as references.
   const secondary = page.locator('[data-testid="other-projects"] li');
-  await expect(secondary.locator("strong")).toHaveText(["Émargo", "Largo IA", "n8n-nodes-opn", "Twenty CRM et n8n", "weave"]);
+  await expect(secondary.locator("strong")).toHaveText(["Émargo", "Largo IA", "n8n-nodes-opn", "Twenty CRM et n8n", "usine"]);
   await expect(page.locator(".work-other img")).toHaveCount(0);
   await expect(cases.locator("img")).toHaveCount(0);
   await expect(cases.locator(".card-role")).toHaveCount(4);
@@ -261,7 +261,7 @@ test("work listing separates delivered references, past collaborations and exper
 for (const locale of locales) {
   test(`${locale}: media gallery is accessible and honest on all featured projects`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    for (const slug of ["emargo", "echo-travel", "blueowl", "weave", "n8n-nodes-opn", "largo", "twenty-crm"]) {
+    for (const slug of ["emargo", "echo-travel", "blueowl", "usine", "n8n-nodes-opn", "largo", "twenty-crm"]) {
       const response = await page.goto(`/${locale}/work/${slug}`);
       expect(response?.status()).toBe(200);
       const figures = page.locator(".project-gallery .project-figure");
@@ -281,9 +281,9 @@ for (const locale of locales) {
   });
 }
 
-test("all 17 published project media files exist and are served as PNG", async ({ request }) => {
+test("all 15 published project media files exist and are served as PNG", async ({ request }) => {
   const assets = Object.keys(PROJECT_VISUALS);
-  expect(assets).toHaveLength(17);
+  expect(assets).toHaveLength(15);
   for (const url of assets) {
     const response = await request.get(url);
     expect(response.status(), `Missing portfolio asset ${url}`).toBe(200);
@@ -311,7 +311,7 @@ for (const locale of locales) {
     const label = locale === "fr" ? "Selon votre besoin" : "Find relevant experience";
     await expect(page.getByRole("heading", { name: label, level: 2 })).toBeVisible();
     await expect(page.locator('[data-testid="reference-projects"] li')).toHaveCount(0);
-    await expect(page.locator('[data-testid="other-projects"] li')).toHaveCount(6);
+    await expect(page.locator('[data-testid="other-projects"] li')).toHaveCount(5);
     await expect(page.locator('[data-testid="case-projects"] .card')).toHaveCount(4);
     await assertNoHorizontalOverflow(page);
     await page.locator('[data-testid="case-projects"] .card').first().click();

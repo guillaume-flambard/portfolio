@@ -7,7 +7,7 @@ test.describe("work gallery", () => {
     await expect(cards).toHaveCount(4);
     const imgs = page.locator(".grid .card img");
     await expect(imgs).toHaveCount(0);
-    await expect(page.getByTestId("other-projects").getByRole("link")).toHaveCount(6);
+    await expect(page.getByTestId("other-projects").getByRole("link")).toHaveCount(5);
   });
 
   test("a gallery card links to its detail page", async ({ page }) => {
