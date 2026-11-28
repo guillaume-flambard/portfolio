@@ -94,11 +94,11 @@ export default function HeroMeasures() {
       <div className="measures-layer" aria-hidden="true">
         {marks.map((mark) =>
           mark.key === "width" ? (
-            <span key={mark.key} className="mark mark-dim" style={{ top: mark.top, left: mark.left, width: mark.width }}>
+            <span key={mark.key} className="measure-mark measure-dim" style={{ top: mark.top, left: mark.left, width: mark.width }}>
               {mark.text}
             </span>
           ) : (
-            <span key={mark.key} className={`mark mark-tag mark-${mark.key}`} style={{ top: mark.top, left: mark.left }}>
+            <span key={mark.key} className={`measure-mark measure-tag measure-${mark.key}`} style={{ top: mark.top, left: mark.left }}>
               {mark.text}
             </span>
           ),

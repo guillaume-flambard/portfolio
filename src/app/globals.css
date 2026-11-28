@@ -172,13 +172,13 @@ h1.h em { font-style: normal; }
 .measures[data-on="false"]::before { opacity: 0; }
 .measures-layer { position: absolute; inset: 0; z-index: 6; transition: opacity .2s var(--ease-out); }
 .measures[data-on="false"] .measures-layer { opacity: 0; }
-.mark { position: absolute; font: 500 11px/1 var(--font-mono); color: var(--redline); white-space: nowrap; animation: mark-in .5s .7s var(--ease-out) both; }
-.mark-dim { border-top: 1px solid var(--redline); padding-top: 6px; }
-.mark-dim::before, .mark-dim::after { content: ""; position: absolute; top: -5px; width: 1px; height: 9px; background: var(--redline); }
-.mark-dim::before { left: 0; }
-.mark-dim::after { right: 0; }
-.mark-tag { background: var(--surface); border: 1px solid var(--redline); padding: 5px 7px; border-radius: 2px; }
-@keyframes mark-in { from { opacity: 0; } to { opacity: 1; } }
+.measure-mark { position: absolute; font: 500 11px/1 var(--font-mono); color: var(--redline); white-space: nowrap; animation: measure-in .5s .7s var(--ease-out) both; }
+.measure-dim { border-top: 1px solid var(--redline); padding-top: 6px; }
+.measure-dim::before, .measure-dim::after { content: ""; position: absolute; top: -5px; width: 1px; height: 9px; background: var(--redline); }
+.measure-dim::before { left: 0; }
+.measure-dim::after { right: 0; }
+.measure-tag { background: var(--surface); border: 1px solid var(--redline); padding: 5px 7px; border-radius: 2px; }
+@keyframes measure-in { from { opacity: 0; } to { opacity: 1; } }
 .measures-toggle {
   pointer-events: auto; position: absolute; right: 0; bottom: -52px; z-index: 6;
   display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 4px;
