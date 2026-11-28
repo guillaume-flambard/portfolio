@@ -6,7 +6,9 @@ import { CASE_PROJECTS } from "@/data/projectNavigation";
 import { CASE_BY_SLUG } from "@/data/caseStudies";
 import type { Lang } from "@/data/caseStudies";
 import { HOME_FAQ, SERVICES } from "@/data/services";
+import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
+import HeroMeasures from "@/components/HeroMeasures";
 
 export const revalidate = 3600;
 
@@ -32,27 +34,61 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
       <header className="hero hero-home" id="main-content" tabIndex={-1}>
         <div className="wrap">
-          <p className="eyebrow"><span className="r" />{t("eyebrow")}</p>
-          <h1 className="h">
-            {t("h1a")} <span className="acc">{t("h1accent")}</span>
-          </h1>
-          <p className="lede">{t("lede")}</p>
-          <p className="hero-identity">{t("identity")}</p>
-          <div className="herobtns hero-actions">
-            <Link className="btn p" href="/contact#freelance">{t("ctaContact")}</Link>
-            <a className="btn s" href="#examples">{t("ctaDemos")}</a>
-          </div>
-          <dl className="hero-facts">
-            <div>
-              <dt>{t("proofLabel")}</dt>
-              <dd className="hero-evidence-links">
-                {CASE_PROJECTS.map((project) => <Link key={project.slug} href={`/work/${project.slug}`}>{project.name}</Link>)}
-              </dd>
+          <div className="hero-grid">
+            <div className="hero-copy">
+              <p className="eyebrow">{t("eyebrow")}</p>
+              <h1 className="h">{t("h1")}</h1>
+              <p className="lede">{t("lede")}</p>
+              <div className="herobtns hero-actions">
+                <Link className="btn p" href="/contact#freelance" data-measure="target">{t("ctaContact")}</Link>
+                <a className="btn s" href="#examples">{t("ctaDemos")}</a>
+              </div>
+              <div className="hero-proof">
+                <p className="hero-proof-title">{t("proofTitle")}</p>
+                <ul>
+                  <li><Link href="/work/medsharing"><b>Medsharing</b> {t("proofMedsharing")}</Link></li>
+                  <li><Link href="/work/echo-travel"><b>Echo Travel</b> {t("proofEcho")}</Link></li>
+                  <li><Link href="/open-source"><b>{t("proofOssName")}</b> {t("proofOss")}</Link></li>
+                </ul>
+              </div>
             </div>
-            <div><dt>{t("availabilityLabel")}</dt><dd>{t("availabilityValue")}</dd></div>
-          </dl>
+            <div className="stage" role="group" aria-label={t("stageLabel")}>
+              <figure className="win w2">
+                <figcaption className="bar" aria-hidden="true"><i /><i /><i /><span>{t("stageBlueowlBar")}</span></figcaption>
+                <Image src="/work/blueowl/hero.png" alt={t("stageBlueowl")} width={1440} height={900} sizes="(max-width: 900px) 60vw, 330px" />
+              </figure>
+              <figure className="win w1">
+                <figcaption className="bar" aria-hidden="true"><i /><i /><i /><span>{t("stageEchoBar")}</span></figcaption>
+                <Image src="/work/echo-travel/hero.png" alt={t("stageEcho")} width={2880} height={1800} sizes="(max-width: 900px) 90vw, 520px" priority />
+              </figure>
+              <figure className="win w3">
+                <figcaption className="bar" aria-hidden="true"><i /><i /><i /><span>{t("stageTwentyBar")}</span></figcaption>
+                <Image src="/work/twenty-crm/02-fiche-creee.png" alt={t("stageTwenty")} width={1456} height={805} sizes="(max-width: 900px) 70vw, 400px" />
+              </figure>
+            </div>
+            <HeroMeasures />
+          </div>
         </div>
       </header>
+
+      <section id="examples" className="band client-examples" aria-labelledby="examples-heading">
+        <div className="wrap">
+          <div className="shead">
+            <h2 id="examples-heading">{t("examplesTitle")}</h2>
+            <p>{t("examplesIntro")}</p>
+          </div>
+          <div className="client-example-list">
+            {CASE_PROJECTS.map((project) => {
+              const study = CASE_BY_SLUG[project.slug];
+              return <article className="client-example" key={project.slug}>
+                <div><p className="client-example-context">{project.name} · {study.role[lang]}</p><h3>{study.need?.[lang]}</h3></div>
+                <div><p>{study.preview[lang]}</p><Link href={`/work/${project.slug}`}>{t("readCase", { name: project.name })}</Link></div>
+              </article>;
+            })}
+          </div>
+          <p className="client-more"><a href={DEMOS_URL}>{t("demosCta")}</a> · <Link href="/work">{t("workLibrary")}</Link></p>
+        </div>
+      </section>
 
       <section className="focus-section" aria-labelledby="focus-heading">
         <div className="wrap">
@@ -79,34 +115,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <p className="focus-evidence"><Link href="/work/blueowl">{t("service1Evidence")} <span aria-hidden="true">↗</span></Link></p>
               <p className="focus-more"><Link href="/services/ai-integration">{t("serviceMore")} <span aria-hidden="true">→</span></Link></p>
             </li>
-          </ol>
-        </div>
-      </section>
-
-      <section id="examples" className="sec client-examples" aria-labelledby="examples-heading">
-        <div className="wrap">
-          <div className="shead">
-            <h2 id="examples-heading">{t("examplesTitle")}</h2>
-            <p>{t("examplesIntro")}</p>
-          </div>
-          <div className="client-example-list">
-            {CASE_PROJECTS.map((project) => {
-              const study = CASE_BY_SLUG[project.slug];
-              return <article className="client-example" key={project.slug}>
-                <div><p className="client-example-context">{project.name} · {study.role[lang]}</p><h3>{study.need?.[lang]}</h3></div>
-                <div><p>{study.preview[lang]}</p><Link href={`/work/${project.slug}`}>{t("readCase", { name: project.name })}</Link></div>
-              </article>;
-            })}
-          </div>
-          <p className="client-more"><a href={DEMOS_URL}>{t("demosCta")}</a> · <Link href="/work">{t("workLibrary")}</Link></p>
-        </div>
-      </section>
-
-      <section className="focus-section client-process" aria-labelledby="process-heading">
-        <div className="wrap">
-          <div className="shead"><h2 id="process-heading">{t("processTitle")}</h2><p>{t("processIntro")}</p></div>
-          <ol className="focus-grid">
-            {[1, 2, 3].map((step) => <li key={step}><span className="focus-number" aria-hidden="true">0{step}</span><h3>{t(`step${step}Title`)}</h3><p>{t(`step${step}Body`)}</p></li>)}
           </ol>
         </div>
       </section>

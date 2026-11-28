@@ -1,18 +1,23 @@
 import { PUBLIC_LINKS } from "@/data/publicLinks";
 import type { Metadata } from "next";
-import { Oswald } from "next/font/google";
+import { Geist_Mono, Schibsted_Grotesk } from "next/font/google";
 import Script from "next/script";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import Backdrop from "@/components/Backdrop";
 import "../globals.css";
 
-const oswald = Oswald({
+const schibsted = Schibsted_Grotesk({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-oswald",
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-geist-mono",
   display: "swap",
 });
 
@@ -67,7 +72,7 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={oswald.variable}>
+    <html lang={locale} className={`${schibsted.variable} ${geistMono.variable}`}>
       <body>
         <script
           type="application/ld+json"
@@ -125,7 +130,6 @@ export default async function LocaleLayout({
             }),
           }}
         />
-        <Backdrop />
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
         {/* Umami on the lab: cookieless page views. The website ID is public by design. */}
         <Script

@@ -47,7 +47,7 @@ for (const locale of ["fr", "en"] as const) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto(`/${locale}/contact`);
       await expect(page.locator("#freelance h2")).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
-      await expect(page.locator(".contact-choice-address")).toHaveCSS("color", "rgb(250, 249, 247)");
+      await expect(page.locator(".contact-choice-address")).toHaveCSS("color", "rgb(232, 237, 243)");
       const links = page.locator(".contact-choice-links a");
       for (const link of await links.all()) {
         await expect(link).toBeVisible();

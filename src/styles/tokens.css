@@ -1,16 +1,77 @@
+/*
+ * Design tokens: the single source of truth for colour, type and rhythm.
+ * Direction "the interface first" (docs/design-direction.md): a cool blue-grey ground with a fine grid,
+ * deep navy ink, one cobalt for links and actions, one technical red for the measurement marks.
+ * Every component reads these names; dark mode only redefines them.
+ */
 :root {
-  --bg: #faf9f7;
-  --ink: #16130f;
-  --muted: #6b6055;
-  --line: #e7e2da;
-  --accent: #ad4c16;
-  --accent-soft: #e58a4a;
-  --surface: #ffffff;
-  --grid: rgba(22, 19, 15, 0.045);
-  --font-display: var(--font-oswald), "Archivo Narrow", system-ui, sans-serif;
-  --font-body: var(--font-oswald), "Archivo Narrow", system-ui, sans-serif;
+  color-scheme: light;
 
-  /* vertical rhythm — the whitespace is the layout */
-  --sec-y: clamp(120px, 18vw, 240px);
-  --narrow: 920px;
+  /* ground and surfaces */
+  --bg: #e9edf2;
+  --bg-raised: #f4f6f9;
+  --surface: #ffffff;
+  --grid: rgb(12 21 34 / 0.05);
+  --grid-major: rgb(12 21 34 / 0.08);
+
+  /* text */
+  --ink: #0c1522;
+  --ink-2: #3b4757;
+  --muted: #546070;
+
+  /* structure */
+  --line: #c9d1db;
+  --line-strong: #6f7b8c;
+
+  /* signal colours */
+  --accent: #1f3fd1;
+  --accent-ink: #ffffff;
+  --redline: #c8204f;
+
+  /* the dark band, the same in both themes */
+  --band-bg: #0c1522;
+  --band-ink: #e8edf3;
+  --band-muted: #a9b5c4;
+  --band-line: #2a3647;
+  --band-accent: #9db0ff;
+
+  /* depth: layered, tinted toward the ground's hue, one light source */
+  --shadow-tint: 24 40 72;
+  --shadow-1: 0 1px 2px rgb(var(--shadow-tint) / 0.1), 0 8px 24px -6px rgb(var(--shadow-tint) / 0.18),
+    0 40px 80px -24px rgb(var(--shadow-tint) / 0.28);
+
+  /* type */
+  --font-display: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* rhythm */
+  --wrap: 1240px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --sec-y: clamp(72px, 10vw, 128px);
+  --narrow: 860px;
+  --radius: 3px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0b1119;
+    --bg-raised: #111924;
+    --surface: #151e2b;
+    --grid: rgb(220 230 245 / 0.035);
+    --grid-major: rgb(220 230 245 / 0.06);
+    --ink: #e8edf3;
+    --ink-2: #c1cad6;
+    --muted: #97a3b3;
+    --line: #253142;
+    --line-strong: #5d6a7c;
+    --accent: #93a8ff;
+    --accent-ink: #0b1119;
+    --redline: #ff7a9c;
+    --band-bg: #060a10;
+    --band-line: #1e2836;
+    --shadow-tint: 0 0 0;
+  }
 }

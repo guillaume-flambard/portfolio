@@ -1,6 +1,6 @@
 # portfolio
 
-Personal portfolio of Guillaume Flambard — full-stack & AI engineer. Bilingual FR/EN, statically
+Personal portfolio of Guillaume Flambard, freelance front-end developer. Bilingual FR/EN, statically
 generated with Next.js.
 
 ## Run
@@ -18,9 +18,10 @@ npm run indexnow # after a deploy that adds pages: pings Bing and other IndexNow
 
 ## Design
 
-Editorial direction: a single condensed grotesque (Oswald), flat surfaces, generous whitespace, and a
-decorative line-art backdrop on desktop. The rules — and what must be checked before shipping a
-visual change — are in [`docs/design-direction.md`](docs/design-direction.md).
+Direction "the interface first": real product screens in the first view, a cool palette with one accent,
+Schibsted Grotesk and Geist Mono, light and dark modes, and live measurement marks that describe the page
+itself. The rules, and what must be checked before shipping a visual change, are in
+[`docs/design-direction.md`](docs/design-direction.md).
 
 Design tokens live in [`src/styles/tokens.css`](src/styles/tokens.css); component styles in
 [`src/app/globals.css`](src/app/globals.css).

@@ -160,19 +160,20 @@ for (const locale of locales) {
 
     test("identifies the engineer, service, experience and next step", async ({ page }) => {
       await page.goto(`/${locale}`);
-      const positioning = locale === "fr" ? "Je développe vos applications" : "I build your web applications";
+      const positioning = locale === "fr" ? "que vous pouvez montrer à vos clients" : "you can show your clients";
       await expect(page.getByRole("heading", { level: 1 })).toContainText(positioning);
       await expect(page.locator(".github-activity")).toHaveCount(0);
       await expect(page.locator(".client-background a[href$=\"/open-source\"]")).toBeVisible();
-      await expect(page.locator(".hero-identity")).toContainText("Memo Labs");
-      await expect(page.locator(".hero-facts")).toContainText("Medsharing");
-      await expect(page.locator(".hero-facts")).toContainText("Echo Travel");
+      await expect(page.locator(".logo")).toContainText("Memo Labs");
+      await expect(page.locator(".hero-proof")).toContainText("Medsharing");
+      await expect(page.locator(".hero-proof")).toContainText("Echo Travel");
       await expect(page.locator(".hero-actions").getByRole("link", { name: locale === "fr" ? "Voir des exemples" : "See examples" }))
         .toHaveAttribute("href", "#examples");
       await expect(page.getByRole("heading", { level: 2, name: locale === "fr" ? "Ce que vous pouvez me confier" : "What you can hire me for" })).toBeVisible();
-      await expect(page.locator(".focus-section:not(.client-process) .focus-grid > li")).toHaveCount(3);
+      await expect(page.locator(".focus-section .focus-grid > li")).toHaveCount(3);
       await expect(page.locator(".client-example")).toHaveCount(4);
-      await expect(page.locator(".client-process ol > li")).toHaveCount(3);
+      // The numbered "how it works in three steps" section was removed with the 2026-11-28 redesign.
+      await expect(page.locator(".client-process")).toHaveCount(0);
       const contact = page.locator(".hero-actions").getByRole("link", {
         name: locale === "fr" ? "Parler de votre projet" : "Discuss your project"
       });
@@ -327,20 +328,23 @@ for (const locale of locales) {
 
     test("employer names link to the right experience or case study", async ({ page }) => {
       await page.goto(`/${locale}`);
-      const links = page.locator(".hero-evidence-links");
-      await expect(links.getByRole("link")).toHaveCount(4);
-      await expect(links.getByRole("link", { name: "Medsharing" })).toHaveAttribute("href", `/${locale}/work/medsharing`);
-      await expect(links.getByRole("link", { name: "Echo Travel" })).toHaveAttribute("href", `/${locale}/work/echo-travel`);
-      await expect(links.getByRole("link", { name: "Blue Owl" })).toHaveAttribute("href", `/${locale}/work/blueowl`);
-      await expect(links.getByRole("link", { name: "Flylooping" })).toHaveAttribute("href", `/${locale}/work/flylooping`);
+      // The hero names the strongest proof; the four professional cases follow in the #examples band.
+      const links = page.locator(".hero-proof");
+      await expect(links.getByRole("link")).toHaveCount(3);
+      await expect(links.getByRole("link", { name: /Medsharing/ })).toHaveAttribute("href", `/${locale}/work/medsharing`);
+      await expect(links.getByRole("link", { name: /Echo Travel/ })).toHaveAttribute("href", `/${locale}/work/echo-travel`);
+      await expect(links.getByRole("link", { name: /Open source/ })).toHaveAttribute("href", `/${locale}/open-source`);
+      const cases = page.locator("#examples .client-example");
+      await expect(cases.locator(`a[href="/${locale}/work/blueowl"]`)).toHaveCount(1);
+      await expect(cases.locator(`a[href="/${locale}/work/flylooping"]`)).toHaveCount(1);
 
-      await links.getByRole("link", { name: "Medsharing" }).click();
+      await links.getByRole("link", { name: /Medsharing/ }).click();
       await expect(page).toHaveURL(new RegExp(`/${locale}/work/medsharing$`));
       await expect(page.getByRole("heading", { level: 1, name: "Medsharing" })).toBeVisible();
       await expect(page.locator(".case-snapshot")).toBeVisible();
 
       await page.goto(`/${locale}`);
-      await links.getByRole("link", { name: "Echo Travel" }).click();
+      await links.getByRole("link", { name: /Echo Travel/ }).click();
       await expect(page).toHaveURL(new RegExp(`/${locale}/work/echo-travel$`));
       await expect(page.getByRole("heading", { name: "Echo Travel", level: 1 })).toBeVisible();
       await assertNoHorizontalOverflow(page);
