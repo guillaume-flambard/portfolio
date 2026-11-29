@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T02:39:05.103Z",
+  "generatedAt": "2026-11-29T11:00:22.543Z",
   "sections": {
     "repositories": {
       "items": [
@@ -1028,13 +1028,13 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-11-28T22:45:20Z",
+          "pushed_at": "2026-11-29T02:39:08Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 9800
+          "size": 9801
         },
         {
           "name": "n8n-nodes-opn",
@@ -1990,7 +1990,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-11-29T02:39:05.103Z",
+      "syncedAt": "2026-11-29T11:00:22.543Z",
       "healthy": true
     },
     "merged": {
@@ -2654,25 +2654,11 @@
           }
         }
       ],
-      "syncedAt": "2026-11-29T02:39:05.103Z",
+      "syncedAt": "2026-11-29T11:00:22.543Z",
       "healthy": true
     },
     "open": {
       "items": [
-        {
-          "title": "feat(poc): le back-office de Rescue Atlas en plugin WordPress",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/161",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "open",
-          "created_at": "2026-11-23T09:48:56Z",
-          "closed_at": null,
-          "pull_request": {
-            "merged_at": null
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
         {
           "title": "fix(edge-functions-dev): remove obsolete Deno flag",
           "html_url": "https://github.com/netlify/primitives/pull/790",
@@ -2884,7 +2870,7 @@
           }
         }
       ],
-      "syncedAt": "2026-11-29T02:39:05.103Z",
+      "syncedAt": "2026-11-29T11:00:22.543Z",
       "healthy": true
     }
   }
