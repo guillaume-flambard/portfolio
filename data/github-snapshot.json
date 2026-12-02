@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T12:16:23.548Z",
+  "generatedAt": "2026-12-02T10:58:33.788Z",
   "sections": {
     "repositories": {
       "items": [
@@ -1028,7 +1028,7 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-11-30T23:43:01Z",
+          "pushed_at": "2026-12-01T12:16:28Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
@@ -1753,7 +1753,7 @@
           "html_url": "https://github.com/memolabs-dev/drop",
           "description": "Get the answer, not the access: agents ask bounded questions to capabilities their owners approve once",
           "language": "TypeScript",
-          "pushed_at": "2026-11-30T11:38:07Z",
+          "pushed_at": "2026-12-01T23:31:31Z",
           "created_at": "2026-10-08T14:17:18Z",
           "topics": [
             "a2a",
@@ -1772,7 +1772,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 13013
+          "size": 13053
         },
         {
           "name": "trufflo",
@@ -1918,7 +1918,7 @@
           "html_url": "https://github.com/memolabs-dev/navirox",
           "description": "Navirox: the framework-agnostic Web to Native Mobile platform, Vue first.",
           "language": "TypeScript",
-          "pushed_at": "2026-11-30T11:24:49Z",
+          "pushed_at": "2026-12-02T07:02:27Z",
           "created_at": "2026-09-17T11:38:39Z",
           "topics": [
             "android",
@@ -1937,7 +1937,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 3479
+          "size": 3489
         },
         {
           "name": "uni-protocol",
@@ -1990,277 +1990,11 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-01T12:16:23.548Z",
+      "syncedAt": "2026-12-02T10:58:33.788Z",
       "healthy": true
     },
     "merged": {
       "items": [
-        {
-          "title": "chore: ajouter Benjamin aux tech leads dans CODEOWNERS",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/185",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-28T15:28:18Z",
-          "closed_at": "2026-11-28T16:32:40Z",
-          "pull_request": {
-            "merged_at": "2026-11-28T16:32:40Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "chore: écarter Dependabot des notes de release générées",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/184",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-28T15:22:58Z",
-          "closed_at": "2026-11-28T16:32:36Z",
-          "pull_request": {
-            "merged_at": "2026-11-28T16:32:36Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: retirer la structure du Monster de la doc des données",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/181",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-27T15:56:48Z",
-          "closed_at": "2026-11-28T16:32:21Z",
-          "pull_request": {
-            "merged_at": "2026-11-28T16:32:21Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: décrire les onglets et les colonnes du Monster",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/124",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-18T07:56:55Z",
-          "closed_at": "2026-11-25T13:47:06Z",
-          "pull_request": {
-            "merged_at": "2026-11-25T13:47:06Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "fix(poc): rafraîchir les identifiants des vignettes Penpot de l'atlas des issues",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/162",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-23T13:35:08Z",
-          "closed_at": "2026-11-23T18:13:17Z",
-          "pull_request": {
-            "merged_at": "2026-11-23T18:13:17Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "feat(poc): atlas des issues, l'arbre des épopées et les issues posées sur les maquettes",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/160",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-22T10:56:51Z",
-          "closed_at": "2026-11-23T13:32:14Z",
-          "pull_request": {
-            "merged_at": "2026-11-23T13:32:14Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "feat: afficher la carte de la Méditerranée centrale",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/143",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-19T07:38:21Z",
-          "closed_at": "2026-11-19T11:07:08Z",
-          "pull_request": {
-            "merged_at": "2026-11-19T11:07:08Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: demander l'écran de 360 px dans le modèle de PR",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/136",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-18T14:49:25Z",
-          "closed_at": "2026-11-18T15:15:04Z",
-          "pull_request": {
-            "merged_at": "2026-11-18T15:15:04Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: dire d'activer mise après l'installation",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/131",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-18T10:06:42Z",
-          "closed_at": "2026-11-18T10:28:06Z",
-          "pull_request": {
-            "merged_at": "2026-11-18T10:28:06Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "chore: installer les outils avec mise et lancer les commandes avec Task",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/126",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-18T09:09:44Z",
-          "closed_at": "2026-11-18T09:54:55Z",
-          "pull_request": {
-            "merged_at": "2026-11-18T09:54:55Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "chore: désigner les tech leads comme code owners",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/116",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-18T07:08:49Z",
-          "closed_at": "2026-11-18T09:25:02Z",
-          "pull_request": {
-            "merged_at": "2026-11-18T09:25:02Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "feat: créer le modèle des opérations et charger le jeu fictif",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/125",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-18T08:08:37Z",
-          "closed_at": "2026-11-18T09:20:12Z",
-          "pull_request": {
-            "merged_at": "2026-11-18T09:20:12Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: mettre CONTRIBUTING et TECHNICAL à jour des décisions",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/88",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-13T17:54:05Z",
-          "closed_at": "2026-11-15T14:31:45Z",
-          "pull_request": {
-            "merged_at": "2026-11-15T14:31:45Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: renvoyer vers le design system depuis CONTRIBUTING",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/86",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-13T17:38:48Z",
-          "closed_at": "2026-11-15T14:31:17Z",
-          "pull_request": {
-            "merged_at": "2026-11-15T14:31:17Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "docs: ouvrir l'espace pocs/ pour les essais des bénévoles",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/50",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-10T10:28:14Z",
-          "closed_at": "2026-11-12T20:30:17Z",
-          "pull_request": {
-            "merged_at": "2026-11-12T20:30:17Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "fix: corriger les petits défauts du socle avant l'arrivée des bénévoles",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/48",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-09T10:39:55Z",
-          "closed_at": "2026-11-12T20:30:33Z",
-          "pull_request": {
-            "merged_at": "2026-11-12T20:30:32Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "refactor: passer le code du socle en anglais",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/44",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-06T14:33:05Z",
-          "closed_at": "2026-11-06T16:47:05Z",
-          "pull_request": {
-            "merged_at": "2026-11-06T16:47:05Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "fix: corriger cinq points relevés à la relecture du socle",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/42",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-06T10:49:54Z",
-          "closed_at": "2026-11-06T16:43:12Z",
-          "pull_request": {
-            "merged_at": "2026-11-06T16:43:12Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "feat: socle du projet en FastAPI, React et Postgres",
-          "html_url": "https://github.com/dataforgoodfr/mediterranean-rescue/pull/10",
-          "repository_url": "https://api.github.com/repos/dataforgoodfr/mediterranean-rescue",
-          "state": "closed",
-          "created_at": "2026-11-04T17:46:36Z",
-          "closed_at": "2026-11-06T10:45:27Z",
-          "pull_request": {
-            "merged_at": "2026-11-06T10:45:27Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
         {
           "title": "fix(contextual-menu): route Tab into the menu when opened with the mouse",
           "html_url": "https://github.com/canonical/react-components/pull/1418",
@@ -2654,7 +2388,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-01T12:16:23.548Z",
+      "syncedAt": "2026-12-02T10:58:33.788Z",
       "healthy": true
     },
     "open": {
@@ -2870,7 +2604,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-01T12:16:23.548Z",
+      "syncedAt": "2026-12-02T10:58:33.788Z",
       "healthy": true
     }
   }
