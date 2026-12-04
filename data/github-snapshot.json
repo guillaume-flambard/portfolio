@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T13:27:43.498Z",
+  "generatedAt": "2026-12-04T08:24:19.519Z",
   "sections": {
     "repositories": {
       "items": [
@@ -1028,7 +1028,7 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-12-02T10:58:38Z",
+          "pushed_at": "2026-12-03T13:27:50Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
@@ -1918,7 +1918,7 @@
           "html_url": "https://github.com/memolabs-dev/navirox",
           "description": "Navirox: the framework-agnostic Web to Native Mobile platform, Vue first.",
           "language": "TypeScript",
-          "pushed_at": "2026-12-02T07:02:27Z",
+          "pushed_at": "2026-12-03T17:58:23Z",
           "created_at": "2026-09-17T11:38:39Z",
           "topics": [
             "android",
@@ -1937,7 +1937,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 3489
+          "size": 3493
         },
         {
           "name": "uni-protocol",
@@ -1990,7 +1990,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-03T13:27:43.498Z",
+      "syncedAt": "2026-12-04T08:24:19.519Z",
       "healthy": true
     },
     "merged": {
@@ -2316,79 +2316,9 @@
           "user": {
             "login": "guillaume-flambard"
           }
-        },
-        {
-          "title": "addeventlistener touch",
-          "html_url": "https://github.com/Nexidel/EnfantsOpeVR/pull/11",
-          "repository_url": "https://api.github.com/repos/Nexidel/EnfantsOpeVR",
-          "state": "closed",
-          "created_at": "2021-11-22T12:23:38Z",
-          "closed_at": "2021-11-22T12:23:47Z",
-          "pull_request": {
-            "merged_at": "2021-11-22T12:23:47Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "test click",
-          "html_url": "https://github.com/Nexidel/EnfantsOpeVR/pull/10",
-          "repository_url": "https://api.github.com/repos/Nexidel/EnfantsOpeVR",
-          "state": "closed",
-          "created_at": "2021-11-22T12:13:31Z",
-          "closed_at": "2021-11-22T12:13:40Z",
-          "pull_request": {
-            "merged_at": "2021-11-22T12:13:40Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "message confirm",
-          "html_url": "https://github.com/Nexidel/EnfantsOpeVR/pull/9",
-          "repository_url": "https://api.github.com/repos/Nexidel/EnfantsOpeVR",
-          "state": "closed",
-          "created_at": "2021-11-22T11:50:13Z",
-          "closed_at": "2021-11-22T11:51:37Z",
-          "pull_request": {
-            "merged_at": "2021-11-22T11:51:36Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "btn && message confirm",
-          "html_url": "https://github.com/Nexidel/EnfantsOpeVR/pull/8",
-          "repository_url": "https://api.github.com/repos/Nexidel/EnfantsOpeVR",
-          "state": "closed",
-          "created_at": "2021-11-22T11:45:50Z",
-          "closed_at": "2021-11-22T11:46:13Z",
-          "pull_request": {
-            "merged_at": "2021-11-22T11:46:13Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "Guillaume",
-          "html_url": "https://github.com/Nexidel/EnfantsOpeVR/pull/5",
-          "repository_url": "https://api.github.com/repos/Nexidel/EnfantsOpeVR",
-          "state": "closed",
-          "created_at": "2021-11-22T09:36:55Z",
-          "closed_at": "2021-11-22T09:53:08Z",
-          "pull_request": {
-            "merged_at": "2021-11-22T09:53:08Z"
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
         }
       ],
-      "syncedAt": "2026-12-03T13:27:43.498Z",
+      "syncedAt": "2026-12-04T08:24:19.519Z",
       "healthy": true
     },
     "open": {
@@ -2604,7 +2534,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-03T13:27:43.498Z",
+      "syncedAt": "2026-12-04T08:24:19.519Z",
       "healthy": true
     }
   }
