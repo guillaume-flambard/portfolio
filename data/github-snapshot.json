@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T13:28:30.661Z",
+  "generatedAt": "2026-12-08T03:11:44.294Z",
   "sections": {
     "repositories": {
       "items": [
@@ -1028,7 +1028,7 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-12-07T02:54:03Z",
+          "pushed_at": "2026-12-07T13:28:35Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
@@ -1990,7 +1990,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-07T13:28:30.661Z",
+      "syncedAt": "2026-12-08T03:11:44.294Z",
       "healthy": true
     },
     "merged": {
@@ -2318,11 +2318,25 @@
           }
         }
       ],
-      "syncedAt": "2026-12-07T13:28:30.661Z",
+      "syncedAt": "2026-12-08T03:11:44.294Z",
       "healthy": true
     },
     "open": {
       "items": [
+        {
+          "title": "fix: unescapeHTML decodes astral numeric HTML entities",
+          "html_url": "https://github.com/RocketChat/Rocket.Chat/pull/41967",
+          "repository_url": "https://api.github.com/repos/RocketChat/Rocket.Chat",
+          "state": "open",
+          "created_at": "2026-08-27T13:53:52Z",
+          "closed_at": null,
+          "pull_request": {
+            "merged_at": null
+          },
+          "user": {
+            "login": "guillaume-flambard"
+          }
+        },
         {
           "title": "fix(edge-functions-dev): remove obsolete Deno flag",
           "html_url": "https://github.com/netlify/primitives/pull/790",
@@ -2478,20 +2492,6 @@
           }
         },
         {
-          "title": "fix: unescapeHTML decodes astral numeric HTML entities",
-          "html_url": "https://github.com/RocketChat/Rocket.Chat/pull/41967",
-          "repository_url": "https://api.github.com/repos/RocketChat/Rocket.Chat",
-          "state": "open",
-          "created_at": "2026-08-27T13:53:52Z",
-          "closed_at": null,
-          "pull_request": {
-            "merged_at": null
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
           "title": "fix(ci): add linux/arm64 platform for Apple Silicon support",
           "html_url": "https://github.com/qonto/qonto-mcp-server/pull/18",
           "repository_url": "https://api.github.com/repos/qonto/qonto-mcp-server",
@@ -2534,7 +2534,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-07T13:28:30.661Z",
+      "syncedAt": "2026-12-08T03:11:44.294Z",
       "healthy": true
     }
   }
