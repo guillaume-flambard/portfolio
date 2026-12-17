@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T10:00:15.653Z",
+  "generatedAt": "2026-12-17T16:36:01.085Z",
   "sections": {
     "repositories": {
       "items": [
@@ -1028,13 +1028,13 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-12-17T03:15:46Z",
+          "pushed_at": "2026-12-17T10:00:20Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 9817
+          "size": 9818
         },
         {
           "name": "n8n-nodes-opn",
@@ -1990,7 +1990,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-17T10:00:15.653Z",
+      "syncedAt": "2026-12-17T16:36:01.085Z",
       "healthy": true
     },
     "merged": {
@@ -2318,11 +2318,25 @@
           }
         }
       ],
-      "syncedAt": "2026-12-17T10:00:15.653Z",
+      "syncedAt": "2026-12-17T16:36:01.085Z",
       "healthy": true
     },
     "open": {
       "items": [
+        {
+          "title": "fix(frontend): render non-hex label colors correctly (#17238)",
+          "html_url": "https://github.com/OpenCTI-Platform/opencti/pull/17331",
+          "repository_url": "https://api.github.com/repos/OpenCTI-Platform/opencti",
+          "state": "open",
+          "created_at": "2026-07-26T09:34:10Z",
+          "closed_at": null,
+          "pull_request": {
+            "merged_at": null
+          },
+          "user": {
+            "login": "guillaume-flambard"
+          }
+        },
         {
           "title": "fix: unescapeHTML decodes astral numeric HTML entities",
           "html_url": "https://github.com/RocketChat/Rocket.Chat/pull/41967",
@@ -2371,20 +2385,6 @@
           "repository_url": "https://api.github.com/repos/canonical/juju-dashboard",
           "state": "open",
           "created_at": "2026-09-02T09:12:23Z",
-          "closed_at": null,
-          "pull_request": {
-            "merged_at": null
-          },
-          "user": {
-            "login": "guillaume-flambard"
-          }
-        },
-        {
-          "title": "fix(frontend): render non-hex label colors correctly (#17238)",
-          "html_url": "https://github.com/OpenCTI-Platform/opencti/pull/17331",
-          "repository_url": "https://api.github.com/repos/OpenCTI-Platform/opencti",
-          "state": "open",
-          "created_at": "2026-07-26T09:34:10Z",
           "closed_at": null,
           "pull_request": {
             "merged_at": null
@@ -2534,7 +2534,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-17T10:00:15.653Z",
+      "syncedAt": "2026-12-17T16:36:01.085Z",
       "healthy": true
     }
   }
