@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T17:40:40.710Z",
+  "generatedAt": "2026-12-19T20:32:58.830Z",
   "sections": {
     "repositories": {
       "items": [
@@ -10,7 +10,7 @@
           "html_url": "https://github.com/guillaume-flambard/engineering-skills",
           "description": "Step-by-step product methods for product engineers, as Agent Skills for Claude Code, Codex and opencode: problem, priorities, shaping, user tests, metrics, shipping.",
           "language": "HTML",
-          "pushed_at": "2026-12-12T10:42:28Z",
+          "pushed_at": "2026-12-19T18:35:54Z",
           "created_at": "2026-11-28T15:16:49Z",
           "topics": [
             "agent-skills",
@@ -22,7 +22,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 559
+          "size": 571
         },
         {
           "name": "fec-reconcile",
@@ -1028,7 +1028,7 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-12-19T13:15:08Z",
+          "pushed_at": "2026-12-19T17:40:44Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
@@ -1692,13 +1692,13 @@
           "html_url": "https://github.com/memolabs-dev/memo-bridge",
           "description": "Independent open-source MCP bridge for Memo Labs — secure multi-host control",
           "language": "JavaScript",
-          "pushed_at": "2026-11-26T17:52:13Z",
+          "pushed_at": "2026-12-19T18:37:58Z",
           "created_at": "2026-10-13T15:19:33Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 2783
+          "size": 2784
         },
         {
           "name": ".github",
@@ -1990,7 +1990,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-19T17:40:40.710Z",
+      "syncedAt": "2026-12-19T20:32:58.830Z",
       "healthy": true
     },
     "merged": {
@@ -2318,7 +2318,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-19T17:40:40.710Z",
+      "syncedAt": "2026-12-19T20:32:58.830Z",
       "healthy": true
     },
     "open": {
@@ -2534,7 +2534,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-19T17:40:40.710Z",
+      "syncedAt": "2026-12-19T20:32:58.830Z",
       "healthy": true
     }
   }
