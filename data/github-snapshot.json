@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T08:45:22.215Z",
+  "generatedAt": "2026-12-20T14:53:31.439Z",
   "sections": {
     "repositories": {
       "items": [
@@ -628,7 +628,7 @@
           "html_url": "https://github.com/guillaume-flambard/foldready",
           "description": "Fold-Ready Score + porting engine for iOS apps on the iPhone Fold (iOS 27). Swift CLI + Next.js web.",
           "language": "HTML",
-          "pushed_at": "2026-11-02T15:44:12Z",
+          "pushed_at": "2026-12-20T12:50:23Z",
           "created_at": "2026-08-10T16:22:59Z",
           "topics": [
             "developer-tools",
@@ -640,7 +640,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 801
+          "size": 805
         },
         {
           "name": "open-design",
@@ -732,7 +732,7 @@
           "html_url": "https://github.com/guillaume-flambard/sku-regulator",
           "description": "From a stubborn EU portal to compliant, multi-country product data. EU health-claims register → Postgres/pgvector → hybrid RAG → compliance dashboard.",
           "language": "Python",
-          "pushed_at": "2026-11-02T15:44:27Z",
+          "pushed_at": "2026-12-20T12:50:15Z",
           "created_at": "2026-08-07T10:44:21Z",
           "topics": [
             "compliance",
@@ -748,7 +748,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 1238
+          "size": 1242
         },
         {
           "name": "knockport",
@@ -756,7 +756,7 @@
           "html_url": "https://github.com/guillaume-flambard/knockport",
           "description": "A hiring journey you type into. Candidates explore the company in a terminal before they apply, and recruiters get evidence instead of a score.",
           "language": "TypeScript",
-          "pushed_at": "2026-11-02T15:44:30Z",
+          "pushed_at": "2026-12-20T12:50:06Z",
           "created_at": "2026-08-07T06:11:43Z",
           "topics": [
             "accessibility",
@@ -771,7 +771,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 10863
+          "size": 10867
         },
         {
           "name": "triagepath",
@@ -779,13 +779,13 @@
           "html_url": "https://github.com/guillaume-flambard/triagepath",
           "description": "Automation ROI analyst: ingest brand ops, score time/money, recommend what to automate first, human-reviewed report. Bilingual FR/EN.",
           "language": "Python",
-          "pushed_at": "2026-11-02T15:44:46Z",
+          "pushed_at": "2026-12-20T12:50:10Z",
           "created_at": "2026-08-02T07:00:03Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 465
+          "size": 470
         },
         {
           "name": "memo-ui",
@@ -1028,13 +1028,13 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-12-20T02:24:44Z",
+          "pushed_at": "2026-12-20T12:37:05Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 9810
+          "size": 9813
         },
         {
           "name": "n8n-nodes-opn",
@@ -1098,13 +1098,13 @@
           "html_url": "https://github.com/guillaume-flambard/weave",
           "description": "Cognitive Runtime (prototype MVP) — shared team memory that makes reusable skills emerge from activity, with per-layer provenance (perso→org). Rust, Postgres/pgvector, MCP.",
           "language": "Rust",
-          "pushed_at": "2026-11-02T15:44:49Z",
+          "pushed_at": "2026-12-20T12:50:18Z",
           "created_at": "2026-07-01T22:40:04Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 9508
+          "size": 9512
         },
         {
           "name": "paykit",
@@ -1706,13 +1706,13 @@
           "html_url": "https://github.com/memolabs-dev/.github",
           "description": "Memo Labs organization automation, GitHub App migration and shared CI",
           "language": "Python",
-          "pushed_at": "2026-11-02T15:47:13Z",
+          "pushed_at": "2026-12-20T13:53:47Z",
           "created_at": "2026-10-13T09:04:40Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 501
+          "size": 516
         },
         {
           "name": "lab-hub",
@@ -1990,7 +1990,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-20T08:45:22.215Z",
+      "syncedAt": "2026-12-20T14:53:31.439Z",
       "healthy": true
     },
     "merged": {
@@ -2318,7 +2318,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-20T08:45:22.215Z",
+      "syncedAt": "2026-12-20T14:53:31.439Z",
       "healthy": true
     },
     "open": {
@@ -2534,7 +2534,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-20T08:45:22.215Z",
+      "syncedAt": "2026-12-20T14:53:31.439Z",
       "healthy": true
     }
   }
