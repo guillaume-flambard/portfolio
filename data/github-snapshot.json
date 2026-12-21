@@ -1,9 +1,37 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T08:55:32.203Z",
+  "generatedAt": "2026-12-21T18:58:13.669Z",
   "sections": {
     "repositories": {
       "items": [
+        {
+          "name": "juice-shop",
+          "full_name": "guillaume-flambard/juice-shop",
+          "html_url": "https://github.com/guillaume-flambard/juice-shop",
+          "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
+          "language": null,
+          "pushed_at": "2026-12-21T12:48:45Z",
+          "created_at": "2026-12-21T16:23:39Z",
+          "topics": [],
+          "fork": true,
+          "archived": false,
+          "private": false,
+          "size": 323031
+        },
+        {
+          "name": "WebGoat",
+          "full_name": "guillaume-flambard/WebGoat",
+          "html_url": "https://github.com/guillaume-flambard/WebGoat",
+          "description": "WebGoat is a deliberately insecure application",
+          "language": null,
+          "pushed_at": "2026-12-21T09:55:11Z",
+          "created_at": "2026-12-21T16:23:37Z",
+          "topics": [],
+          "fork": true,
+          "archived": false,
+          "private": false,
+          "size": 109945
+        },
         {
           "name": "engineering-skills",
           "full_name": "guillaume-flambard/engineering-skills",
@@ -1028,13 +1056,13 @@
           "html_url": "https://github.com/guillaume-flambard/portfolio",
           "description": null,
           "language": "TypeScript",
-          "pushed_at": "2026-12-21T02:06:15Z",
+          "pushed_at": "2026-12-21T08:55:36Z",
           "created_at": "2026-07-15T12:55:26Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 9815
+          "size": 9816
         },
         {
           "name": "n8n-nodes-opn",
@@ -1443,34 +1471,6 @@
           "size": 84
         },
         {
-          "name": "accordo",
-          "full_name": "guillaume-flambard/accordo",
-          "html_url": "https://github.com/guillaume-flambard/accordo",
-          "description": "Accordo: a contract negotiation assistant. Next.js 15 and TypeScript.",
-          "language": "TypeScript",
-          "pushed_at": "2026-02-05T14:27:20Z",
-          "created_at": "2025-04-30T11:48:59Z",
-          "topics": [],
-          "fork": false,
-          "archived": true,
-          "private": false,
-          "size": 193
-        },
-        {
-          "name": "docusync",
-          "full_name": "guillaume-flambard/docusync",
-          "html_url": "https://github.com/guillaume-flambard/docusync",
-          "description": "DocuSync: B2B micro-SaaS that automatically syncs Google Workspace documents (Docs, Sheets, Slides).",
-          "language": "TypeScript",
-          "pushed_at": "2025-04-30T10:41:37Z",
-          "created_at": "2025-04-30T09:26:20Z",
-          "topics": [],
-          "fork": false,
-          "archived": true,
-          "private": false,
-          "size": 115
-        },
-        {
           "name": "mojolink-site",
           "full_name": "guillaume-flambard/mojolink-site",
           "html_url": "https://github.com/guillaume-flambard/mojolink-site",
@@ -1483,6 +1483,20 @@
           "archived": true,
           "private": false,
           "size": 158
+        },
+        {
+          "name": "accordo",
+          "full_name": "guillaume-flambard/accordo",
+          "html_url": "https://github.com/guillaume-flambard/accordo",
+          "description": "Accordo: a contract negotiation assistant. Next.js 15 and TypeScript.",
+          "language": "TypeScript",
+          "pushed_at": "2026-02-05T14:27:20Z",
+          "created_at": "2025-04-30T11:48:59Z",
+          "topics": [],
+          "fork": false,
+          "archived": true,
+          "private": false,
+          "size": 193
         },
         {
           "name": "project-quest-sandbox",
@@ -1706,13 +1720,13 @@
           "html_url": "https://github.com/memolabs-dev/.github",
           "description": "Memo Labs organization automation, GitHub App migration and shared CI",
           "language": "Python",
-          "pushed_at": "2026-12-21T08:49:32Z",
+          "pushed_at": "2026-12-21T12:40:16Z",
           "created_at": "2026-10-13T09:04:40Z",
           "topics": [],
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 516
+          "size": 528
         },
         {
           "name": "lab-hub",
@@ -1753,7 +1767,7 @@
           "html_url": "https://github.com/memolabs-dev/drop",
           "description": "Get the answer, not the access: agents ask bounded questions to capabilities their owners approve once",
           "language": "TypeScript",
-          "pushed_at": "2026-12-14T11:37:55Z",
+          "pushed_at": "2026-12-21T11:35:26Z",
           "created_at": "2026-10-08T14:17:18Z",
           "topics": [
             "a2a",
@@ -1772,7 +1786,7 @@
           "fork": false,
           "archived": false,
           "private": false,
-          "size": 13108
+          "size": 13109
         },
         {
           "name": "trufflo",
@@ -1990,7 +2004,7 @@
           "size": 2090
         }
       ],
-      "syncedAt": "2026-12-21T08:55:32.203Z",
+      "syncedAt": "2026-12-21T18:58:13.669Z",
       "healthy": true
     },
     "merged": {
@@ -2318,7 +2332,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-21T08:55:32.203Z",
+      "syncedAt": "2026-12-21T18:58:13.669Z",
       "healthy": true
     },
     "open": {
@@ -2534,7 +2548,7 @@
           }
         }
       ],
-      "syncedAt": "2026-12-21T08:55:32.203Z",
+      "syncedAt": "2026-12-21T18:58:13.669Z",
       "healthy": true
     }
   }
